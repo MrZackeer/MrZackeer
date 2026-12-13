@@ -2,8 +2,6 @@
   <img src="./assets/header-v2.svg" alt="MrZackeer" width="100%">
 </p>
 
-<h3>Hola, soy Stiven</h3>
-
 <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,angular,js,ts,docker,nginx,nodejs,nestjs,react,php,postgres,mysql,linux,git&theme=dark" alt="Tecnologías">
 
 <br><br>
